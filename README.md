@@ -10,13 +10,17 @@ A career ladder for engineers who solve technical problems for paying customers.
 
 ## Why this exists
 
-Software engineers have a well-documented path from their first job to principal. Support engineers mostly do not. Many support ladders stop at senior. After that the options are to manage people or to move into engineering or product, and the company loses the person who understood its customers best.
+I got into support because I like helping people. I started in consumer support, then moved through enterprise and developer support and into supporting new products before and after they launch.
 
-That is an expensive gap, because support is two things at once. It is a cost centre, and it is part of the product. What happens when the product breaks is part of what the customer bought. A company that treats support only as a cost will try to shrink it. A company that treats it as part of the product will ask what its most experienced support engineers could change.
+When I grow up, I want to be a principal engineer in support. At most companies that is not a thing yet. This ladder is my attempt to make it one.
 
-The usual picture of a senior support engineer is someone who closes the hardest cases. This ladder keeps that and goes further. A principal support engineer changes how the company builds, launches and supports its products, so that fewer cases exist and the ones that remain end well. Their work shows up in the roadmap, in launch decisions and in what customers say about the company.
+Software engineers have a well-documented path from their first job to principal. Support engineers mostly do not. The paths to principal I have seen were written for people who build the product, and I wanted to know what the same path looks like for people who face the customer. Many support ladders stop at senior. After that the options are to manage people or to move into engineering or product, and the company loses the person who understood its customers best.
 
-The ladder describes that path in terms a manager can observe.
+I think that gap is expensive, because support is two things at once. It is a cost center, and it is part of the product. What happens when the product breaks is part of what the customer bought. A company that treats support only as a cost will try to shrink it. A company that treats it as part of the product will ask what its most experienced support engineers could change.
+
+The usual picture of a senior support engineer is someone who closes the hardest cases. I think the path goes further than that. To me, a principal support engineer changes how the company builds, launches and supports its products, so that fewer cases exist and the ones that remain end well. Their work shows up in the roadmap, in launch decisions and in what customers say about the company.
+
+I wrote this ladder to describe that path in terms a manager can observe. The six principles in it are the ones I work by.
 
 ## The six principles
 
@@ -40,7 +44,7 @@ Support cases are the most detailed record a company has of where its product fa
 
 ### 5. See the whole system
 
-A customer's problem does not follow the organisation chart. Support is often the only team that sees the product the way a customer does, from one end to the other. Seeing the whole system means knowing which team owns what, bringing two teams together when each owns part of a problem, and saying before a launch what it will be like to support.
+A customer's problem does not follow the organization chart. Support is often the only team that sees the product the way a customer does, from one end to the other. Seeing the whole system means knowing which team owns what, bringing two teams together when each owns part of a problem, and saying before a launch what it will be like to support.
 
 ### 6. Leave the customer more capable
 
@@ -55,7 +59,7 @@ The titles match the ones most software engineering ladders use. That is deliber
 | **Associate Support Engineer** | A single case with a known answer | The customer in front of them | Works from documented steps and asks early when the steps run out |
 | **Support Engineer** | Any case in their product area, including undocumented ones | Teammates, and the engineers they hand bugs to | Independent day to day; asks for help on the unusual |
 | **Senior Support Engineer** | A product area: its recurring problems, tools and documentation | The support team, plus product and engineering for that area | Sets their own priorities within team goals |
-| **Staff Support Engineer** | The support organisation: how it works across products and regions | Support leadership and several product teams | Finds the problems worth solving and arrives with a plan |
+| **Staff Support Engineer** | The support organization: how it works across products and regions | Support leadership and several product teams | Finds the problems worth solving and arrives with a plan |
 | **Principal Support Engineer** | The company's customer experience: how products are built, launched and supported | Company leadership and the product roadmap | Given a direction, not a task; defines what support should become |
 
 Two things to keep in mind when reading the table:

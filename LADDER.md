@@ -16,7 +16,7 @@ How to read it:
 | **Associate** | Acknowledges what the problem is costing the customer before asking for details. Replies when promised, even when there is no news. |
 | **Support Engineer** | Reads the customer's situation and adjusts: brief with an expert in a hurry, patient with someone new. Calms a frustrated customer without help and keeps the case moving. |
 | **Senior** | Takes the cases others find hardest: long-running, escalated, or watched by executives. Coaches teammates through difficult conversations using real cases. |
-| **Staff** | Shapes how the whole support organisation communicates: response standards, how delays and outages are explained, what is promised and what is not. Finds where a process forces engineers to treat customers badly, and changes it. |
+| **Staff** | Shapes how the whole support organization communicates: response standards, how delays and outages are explained, what is promised and what is not. Finds where a process forces engineers to treat customers badly, and changes it. |
 | **Principal** | Is trusted in a crisis by the company's most important customers and by its own executives. Makes sure decisions on policy, pricing and product changes take account of how customers will experience them. |
 
 ## 2. Own the conclusion, not just the ticket
@@ -36,7 +36,7 @@ How to read it:
 | **Associate** | Uses the documentation and reports where it is wrong or missing. Leaves case notes a colleague could reuse. |
 | **Support Engineer** | After solving something new, writes the missing article, saved reply or troubleshooting step. Fixes small things directly where the team allows it, such as a documentation change or a simple code fix. |
 | **Senior** | Builds tools and automation that take recurring work off the team, and maintains them. Prepares the team for new features before they ship: how to troubleshoot them, what to collect, where to send bugs. |
-| **Staff** | Removes whole classes of cases across the organisation by working with engineering on the cause. Decides what support should build, buy or automate, and shows the result in case volume and handling time. |
+| **Staff** | Removes whole classes of cases across the organization by working with engineering on the cause. Decides what support should build, buy or automate, and shows the result in case volume and handling time. |
 | **Principal** | Changes the product and the way it is built so that problems are designed out before launch. Sets the direction for how support work is done, including which work people should stop doing by hand. |
 
 ## 4. Turn cases into business value
@@ -53,10 +53,10 @@ How to read it:
 
 | Level | What it looks like |
 |---|---|
-| **Associate** | Knows their product area and the documented escalation routes. Recognises when a problem is outside what they know and says so early. |
+| **Associate** | Knows their product area and the documented escalation routes. Recognizes when a problem is outside what they know and says so early. |
 | **Support Engineer** | Understands how their product area connects to the rest: what it depends on and what depends on it. Sends a bug to the right team the first time, with what that team needs. |
 | **Senior** | Knows which team owns what, including the parts nobody is sure about. When two teams each say a problem belongs to the other, brings them together and gets it resolved. Speaks for support in release and launch reviews for their area. |
-| **Staff** | Understands the full product and the organisation behind it well enough to predict where a change in one place will cause cases in another. Sets the standard for when a launch is ready to be supported, and is listened to when it is not. |
+| **Staff** | Understands the full product and the organization behind it well enough to predict where a change in one place will cause cases in another. Sets the standard for when a launch is ready to be supported, and is listened to when it is not. |
 | **Principal** | Sees how product, engineering, sales and support decisions combine into what the customer experiences, and where they pull against each other. Is consulted before major decisions are made. |
 
 ## 6. Leave the customer more capable
